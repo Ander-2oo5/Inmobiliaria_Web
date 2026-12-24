@@ -16,7 +16,7 @@ El proyecto sigue el patrón de diseño **Modelo-Vista-Controlador (MVC)**:
 
 - **Modelo (`Modelo`)**: Representa los datos y la lógica de negocio de la aplicación. Incluye clases como `Cliente.java`, `Inmueble.java`, `Compra.java`, `Pago.java` y `Vendedor.java`.
 - **Vista (`Vista`)**: Representa la interfaz de usuario (UI) de la aplicación. Incluye formularios Java Swing para interactuar con el usuario, como `GestionClientes.java`, `GestionPropiedad.java` y `Login.java`.
-- **Controlador (`Controlador`)**: Actúa como intermediario entre el Modelo y la Vista. Maneja la entrada del usuario, actualiza el Modelo y selecciona la Vista apropiada para mostrar. Ejemplalos incluyen `ClienteControlador.java` e `InmuebleControlador.java`.
+- **Controlador (`Controlador`)**: Actúa como intermediario entre el Modelo y la Vista. Maneja la entrada del usuario, actualiza el Modelo y selecciona la Vista apropiada para mostrar. Ejemplos incluyen `ClienteControlador.java` e `InmuebleControlador.java`.
 
 El proyecto también utiliza el siguiente patrón **Data Access Object (DAO)**:
 
@@ -120,3 +120,12 @@ El código fuente del proyecto está organizado en los siguientes paquetes princ
 - **`Imagenes`**: Contiene las imágenes utilizadas en la interfaz de usuario.
 
 Esta estructura ayuda a mantener el código organizado, modular y facilita su mantenimiento y escalabilidad.
+
+
+---
+
+## ⚙️ Requisitos y Ejecución Local
+
+1. **Requisitos:** JDK 11+ (o JDK 8+), Apache NetBeans IDE y MySQL Server.
+2. **Base de datos:** Configura las credenciales de conexión MySQL en `src/PatronSingleton/DatabaseConnection.java`.
+3. **Ejecutar:** Abre el proyecto en NetBeans (`File → Open Project`) y ejecuta la clase principal `src/App/Main.java`.
